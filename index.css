@@ -1,0 +1,92 @@
+/* Write your code here. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0px;
+}
+
+.bg-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/congrats-card-bg.png');
+  background-size: cover;
+  min-height: 100vh;
+}
+
+.main-heading {
+  color: #0f172a;
+  font-family: 'Roboto';
+  font-size: 32px;
+  font-weight: 500;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #cffafe;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 18px;
+  width: 80%;
+}
+
+.profile-img {
+  width: 145px;
+  height: 145px;
+}
+
+.title {
+  color: #1e293b;
+  font-size: 24px;
+  font-family: 'Roboto';
+  font-weight: 500;
+  margin-top: 24px;
+}
+
+.description {
+  text-align: center;
+  color: #1e293b;
+  font-family: 'Robot';
+  font-size: 14px;
+}
+
+.watch-image {
+  margin-top: 24px;
+}
+
+@media screen and (min-width: 768px) {
+  .main-heading {
+    font-size: 64px;
+  }
+
+  .card {
+    width: 50%;
+    padding: 48px;
+    margin-top: 24px;
+  }
+  .title {
+    font-size: 32px;
+  }
+  .description {
+    font-size: 18px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .card {
+    width: 48%;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .card {
+    width: 30%;
+  }
+}
